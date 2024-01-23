@@ -1,3 +1,4 @@
+```
 musixtex -> tex
 lilypobd -> tex
 musescore -> 7200yen / annual
@@ -7,3 +8,4 @@ Sibelius -> gui(mac or windows)
 Dorico -> gui(mac or windows or ipad)
 Noteflight
 Notion
+```
